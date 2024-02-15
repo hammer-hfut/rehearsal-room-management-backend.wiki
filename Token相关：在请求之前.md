@@ -13,4 +13,8 @@ http://127.0.0.1:16458/auth/test-token ❌
 // 如果是/user/{id}这种url参数，也需要带上参数
 /user/114514 🆗
 ```
-- `token` : token的拼接方式为 `Bearer [uToken][urlToken]`。比如 `uToken` 为：AAABjaK8Kqg= , `urlToken` 为 4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ=， 得到的 `token` 就是 "Bearer AAABjaK8Kqg=4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="。
+- `token` : token的拼接方式为 `Bearer [uToken][urlToken]`。比如
+```uToken = "AAABjaK8Kqg="
+urlToken = "4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="
+token = "Bearer AAABjaK8Kqg=4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="
+```
