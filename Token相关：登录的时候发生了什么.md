@@ -1,3 +1,5 @@
+⚠️ 为了方便调试，如果你需要跳过token认证阶段，可以在 `interceptor/AuthInterceptor.kt`中，将 `const val DEBUG_MODE = true` 进行修改
+
 # 发送请求
 登录的时候需要三个数据：`username: string`, `timestamp: number`, `password: string`， 其中，`password`的值是密码进行 bcrypt 加密后的值
 
