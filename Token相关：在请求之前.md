@@ -14,7 +14,9 @@ http://127.0.0.1:16458/auth/test-token ❌
 /user/114514 🆗
 ```
 - `token` : token的拼接方式为 `Bearer [uToken][urlToken]`。比如
-```uToken = "AAABjaK8Kqg="
+```
+uToken = "AAABjaK8Kqg="
 urlToken = "4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="
 token = "Bearer AAABjaK8Kqg=4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="
 ```
+之后需要将`token`赋值给`Header`的 `Authorization` 
