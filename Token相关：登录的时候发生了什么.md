@@ -6,5 +6,5 @@
 # 后端返回之后
 如果成功了，后端会返回 `utoken: string`, `lifetime: number`, `timestamp: number`，接下来需要用这些生成之后**所有请求**都要使用的token。定义下面几个值
 - `key`: 将后端返回的 `timestamp` 和之前发送请求的时候使用的 `timestamp` 相加，得到一个 `key: number`
-- `keySpec`: 我们将 `key` 通过`toString`直接转换为16个字符的一个string，在高位填充'X'，得到的就是 `keySpec` ，它作为之后进行AES加密的密钥
+- `keySpec`: 我们将 `key` 通过`toString`直接转换为16个字符的一个string，不足16B则在高位填充'X'，得到的就是 `keySpec` ，它作为之后进行AES加密的密钥
 - `id`: 用户的id需要将 `utoken` 进行base64的解码，并减去后端返回的那个`timestamp`，最终得到的值就是用户的id
