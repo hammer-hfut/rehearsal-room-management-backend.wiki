@@ -20,3 +20,5 @@ urlToken = "4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="
 token = "Bearer AAABjaK8Kqg=4ttjB9VHLMVstBZtEZa2N2P87U0utVJlSDdiPn6zCwQ="
 ```
 之后需要将`token`赋值给`Header`的 `Authorization` 
+
+### [下一篇: 刷新key] (https://github.com/hammer-hfut/rehearsal-room-management-backend/wiki/Token相关：刷新key)
