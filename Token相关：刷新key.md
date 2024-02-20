@@ -11,7 +11,7 @@
 在`key`被更改的时候（登录、刷新key），重新计算一次`key`的过期时间，在每一次打开页面的时候进行判定，如果`key`已经过期了，那么进行一次刷新key的请求
 
 # refreshKey请求
-这个请求只需要一个 `key` 作为url路径参数(`token` 仍然是需要的)，它会返回一个 `rand: number`, `lifetime: number`
+这个请求只需要一个 `key` 作为url路径参数(进行这个请求仍然是需要携带 `token` 的)，它会返回一个 `rand: number`, `lifetime: number`
 - `lifetime`: 和登录相同，代表当前 `key` 的**有效时长**
 - `rand`: 运算 `key % rand`，如果结果是奇数，则 `key = key + rand` ，否则 `key = key - rand`
 - 之后记得重新运算一下 `keySpec`
