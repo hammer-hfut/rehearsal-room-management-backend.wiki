@@ -1,6 +1,7 @@
 推荐先阅读： [登录的时候发生了什么](https://github.com/hammer-hfut/rehearsal-room-management-backend/wiki/Token%E7%9B%B8%E5%85%B3%EF%BC%9A%E7%99%BB%E5%BD%95%E7%9A%84%E6%97%B6%E5%80%99%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88)
 # 概述
 本次的加密逻辑为：前端发送 `token` ，后端解码出一个url，如果这个url和当前请求的url相匹配，那么认证通过
+
 那么如何生成这个 `token` 呢
 
 # TOKEN生成
