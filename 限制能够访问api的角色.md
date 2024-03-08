@@ -7,7 +7,7 @@
 
 参数名 | 类型 | 默认值 | 描述
 -- | -- | -- | --
-roles | List<String> | - | Role的name的数组，若用户拥有这些role中的任何一个，就可以访问该接口；必填参数。
+roles | List\<String\> | - | Role的name的数组，若用户拥有这些role中的任何一个，就可以访问该接口；必填参数。
 requireBand | Boolean | false | 如果设置为true，那么权限的命名空间必须是对应的band才能访问；可选参数。
 
 **e.g.**: `@RolesRequired(["hrm", "appointment"])`, 用户只要拥有 hrm 或 appoint 中的任何一个就可以访问该接口
