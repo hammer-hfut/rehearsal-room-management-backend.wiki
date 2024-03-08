@@ -18,3 +18,4 @@
 ## 更方便地编写Api
 
 * [在函数中轻松获取请求者的信息](https://github.com/hammer-hfut/rehearsal-room-management-backend/wiki/在函数中轻松获取请求者的信息)
+* [限制能够访问api的角色](https://github.com/hammer-hfut/rehearsal-room-management-backend/wiki/限制能够访问api的角色)
