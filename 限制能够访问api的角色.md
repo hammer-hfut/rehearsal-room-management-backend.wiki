@@ -22,6 +22,7 @@ requireBand | Boolean | false | 如果设置为true，那么权限的命名空�
 
 // BAD
 "data": 123
+```
 
 ## BasicRoles
 每次都手动写role的name，不方便而且很容易写错，于是我提供了`BasicRoles`！
