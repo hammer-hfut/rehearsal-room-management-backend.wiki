@@ -14,13 +14,13 @@ requireBand | Boolean | false | 如果设置为true，那么权限的命名空�
 
 **e.g.:** 
 ```
-    @GET
-    @Path("/token")
-    @RunOnVirtualThread
-    @RolesRequired(roles = [BasicRoles.APPOINTMENT, BasicRoles.EQUIPMENT])
-    fun testToken(
-        @Context headers: HttpHeaders,
-    ): String {}
+@GET
+@Path("/token")
+@RunOnVirtualThread
+@RolesRequired(roles = [BasicRoles.APPOINTMENT, BasicRoles.EQUIPMENT])
+fun testToken(): String {
+    return "YEE"
+}
 ````
 
 
