@@ -1,4 +1,4 @@
-⚠️为了方便调试，如果你需要跳过token认证阶段，可以在 `application.yml` 中，将 `app-config.ignore-role = true` 进行修改
+⚠️为了方便调试，如果你需要跳过role的认证阶段，可以在 `application.yml` 中，将 `app-config.ignore-role = true` 进行修改
 ## `@RolesRequired()`
 
 这个注解让你能够简单地控制**哪些角色能够访问这个api**这个问题
