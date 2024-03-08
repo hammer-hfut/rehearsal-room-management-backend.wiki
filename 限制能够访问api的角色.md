@@ -12,7 +12,7 @@ requireBand | Boolean | false | 如果设置为true，那么权限的命名空�
 
 **e.g.**: `@RolesRequired(["hrm", "appointment"])`, 用户只要拥有 hrm 或 appoint 中的任何一个就可以访问该接口
 
-⚠️如果需要使用 [requireBand] ，务必通过json object携带bandId, 并将bandId放在根上
+⚠️目前来说，如果需要使用 [requireBand] ，务必通过json object携带bandId, 并将bandId放在根上
 
 ```
 // GOOD
