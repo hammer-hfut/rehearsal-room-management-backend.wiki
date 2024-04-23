@@ -1,7 +1,7 @@
 ⚠️ 为了方便调试，如果你需要跳过token认证阶段，可以在 `application.yml`中，将 `app-config.debug = true` 进行修改
 
 # 发送请求
-登录的时候需要三个数据：`username: string`, `timestamp: number`, `password: string`， 其中，`password`的值是密码进行 bcrypt 加密后的值
+登录的时候需要三个数据：`username: string`, `timestamp: number`, `password: string`， 其中，`password`的值是密码进行 md5 加密后的值
 
 # 后端返回之后
 如果成功了，后端会返回 `utoken: string`, `lifetime: number`, `timestamp: number`，接下来需要用这些生成之后**所有请求**都要使用的token。定义下面几个值
